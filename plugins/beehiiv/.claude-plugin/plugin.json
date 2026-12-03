@@ -8,6 +8,7 @@
     "url": "https://www.beehiiv.com"
   },
   "homepage": "https://developers.beehiiv.com",
+  "privacyPolicyUrl": "https://www.beehiiv.com/privacy",
   "repository": "https://github.com/beehiiv/agents",
   "license": "MIT",
   "keywords": [
