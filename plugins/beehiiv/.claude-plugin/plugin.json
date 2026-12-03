@@ -1,5 +1,6 @@
 {
   "name": "beehiiv",
+  "displayName": "beehiiv",
   "version": "0.3.0",
   "description": "beehiiv newsletter, podcast and community platform. Draft and edit posts, manage subscribers and segments, set up automations, schedule podcast episodes, moderate communities, and read analytics.",
   "author": {
@@ -9,6 +10,9 @@
   },
   "homepage": "https://developers.beehiiv.com",
   "privacyPolicyUrl": "https://www.beehiiv.com/privacy",
+  "termsOfServiceUrl": "https://www.beehiiv.com/tou",
+  "supportUrl": "https://www.beehiiv.com/support",
+  "documentationUrl": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp",
   "repository": "https://github.com/beehiiv/agents",
   "license": "MIT",
   "keywords": [
