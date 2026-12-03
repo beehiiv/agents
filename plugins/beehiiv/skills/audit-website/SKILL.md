@@ -9,7 +9,7 @@ These are instructions for you to carry out now, in this conversation, using the
 
 Score the live site and list each finding with its page and its fix. This skill never writes to the site, and it never publishes anything.
 
-1. **Find the live site.** List the publication's sites (`list_sites`) and use the live one. Get its builder and details (`get_site`). On the simple `website` builder, page tools cannot read pages. Say so plainly, then audit only what the tools return.
+1. **Find the live site.** List the publication's sites (`list_sites`) and use the live one. Get its builder and details (`get_site`). A `legacy` site cannot be read: say so plainly, point the publisher to the migration option in the website section, and stop. On the website builder (`website`), `get_page_content` returns the editable elements, so read links and images from their `url` and `src`.
 2. **List the pages.** List the site's pages (`list_pages`) and note which are disabled. Read each enabled page's metadata (`get_page`) for its meta title and meta description. Read each page body (`get_page_content`) for its internal links and images.
 3. **Check navigation.** Read the navbar and footer links (`get_site_global`). An internal link to a disabled or missing page is broken, unless an active redirect covers it.
 4. **Check redirects.** List the redirects (`list_site_redirects`). Treat a link covered by an active redirect as working. Flag a redirect that points to another redirect, because that makes a chain.
