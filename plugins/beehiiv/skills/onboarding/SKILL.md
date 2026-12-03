@@ -31,4 +31,4 @@ Some failures are expected:
 
 - A plan gate is correct behaviour. Mark that item "needs a paid plan" once and move on. Never retry it.
 - Before you edit a post's content, read it again so the edit uses the current version. Stale content causes errors.
-- On a website built with the simple builder, some site tools are not available yet. Say so, and leave the website items for beehiiv.
+- On a site still on the legacy website builder, the site tools cannot read or change it. Say so, point the publisher to the migration option in the website section, and leave the website items for beehiiv.
